@@ -106,4 +106,20 @@ Selected features:
 | `titanic_outliers_removed.csv` | Dataset after IQR filtering |
 
 ### 7. How to Run the Project
+Install the required libraries:
 
+pip install pandas numpy matplotlib seaborn scikit-learn
+
+Run the Python program:
+
+python data_cleaning.py
+
+8. Conclusion
+
+Successfully completed the data cleaning and preprocessing workflow using Python. The project provided practical experience in data exploration, missing-value handling, categorical encoding, feature scaling, data visualization, and outlier detection.
+
+9. Author
+
+Pranesh Thirumalai
+
+GitHub: Praneshthirumalai
